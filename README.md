@@ -136,8 +136,4 @@ Classificação de cursos em evasão alta ou baixa a partir dos microdados do IN
   </picture>
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=evelinesantiago&label=Visitas+no+perfil&color=a855f7&style=flat" alt="Contador de visitas" />
-</p>
-
 <p align="center"><i>Obrigada pela visita! Vamos conversar? 💬</i></p>

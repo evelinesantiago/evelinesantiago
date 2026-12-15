@@ -126,8 +126,9 @@ Classificação de cursos em evasão alta ou baixa a partir dos microdados do IN
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=evelinesantiago&theme=tokyonight&hide_border=true&locale=pt_br" alt="Sequência de contribuições" />
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
-    <img src="profile-3d-contrib/profile-south-season-animate.svg" alt="Gráfico 3D das minhas contribuições" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelinesantiago/evelinesantiago/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelinesantiago/evelinesantiago/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/evelinesantiago/evelinesantiago/output/pacman-contribution-graph.svg" alt="Pac-Man comendo minhas contribuições" />
   </picture>
 </div>
 

@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+a+Eveline+" alt="Olá, eu sou a Eveline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+a+Eveline;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%C2%B7+UFC+Quixad%C3%A1;Desenvolvedora+Full+Stack;Java+%C2%B7+Spring+Boot+%C2%B7+Vue.js;Dados+%26+Machine+Learning" alt="Olá, eu sou a Eveline" />
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="36" alt="👋" />
 
 <a href="https://www.linkedin.com/in/eveline-santiago" title="Meu LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:evelineesantiago@gmail.com" title="Me mande um e-mail"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>

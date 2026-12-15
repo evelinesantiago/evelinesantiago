@@ -58,15 +58,19 @@
   <img src="https://skillicons.dev/icons?i=html" height="48" title="HTML" alt="html" />
   <img src="https://skillicons.dev/icons?i=css" height="48" title="CSS" alt="css" />
   <img src="https://skillicons.dev/icons?i=python" height="48" title="Python" alt="python" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="48" title="Fastapi" alt="fastapi" />
   <img src="https://skillicons.dev/icons?i=sklearn" height="48" title="scikit-learn" alt="sklearn" />
   <img src="https://skillicons.dev/icons?i=postgres" height="48" title="PostgreSQL" alt="postgres" />
   <img src="https://skillicons.dev/icons?i=mysql" height="48" title="MySQL" alt="mysql" />
   <img src="https://skillicons.dev/icons?i=gitlab" height="48" title="GitLab CI/CD" alt="gitlab" />
   <img src="https://skillicons.dev/icons?i=git" height="48" title="Git" alt="git" />
   <img src="https://skillicons.dev/icons?i=aws" height="48" title="AWS" alt="aws" />
+  <img src="https://skillicons.dev/icons?i=docker" height="48" title="Docker" alt="docker" />
   <img src="https://skillicons.dev/icons?i=kotlin" height="48" title="Kotlin" alt="kotlin" />
   <img src="https://skillicons.dev/icons?i=cpp" height="48" title="C++" alt="cpp" />
   <img src="https://skillicons.dev/icons?i=cs" height="48" title="C#" alt="cs" />
+  <img src="https://skillicons.dev/icons?i=latex" height="48" title="Latex" alt="latex" />
+  <img src="https://skillicons.dev/icons?i=linux" height="48" title="Linux" alt="linux" />
   <img src="https://skillicons.dev/icons?i=idea" height="48" title="IntelliJ IDEA" alt="idea" />
   <img src="https://skillicons.dev/icons?i=pycharm" height="48" title="PyCharm" alt="pycharm" />
   <img src="https://skillicons.dev/icons?i=vscode" height="48" title="VS Code" alt="vscode" />

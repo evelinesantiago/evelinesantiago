@@ -1,8 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=2000&color=A855F7&vCenter=true&width=380&height=45&lines=Ol%C3%A1%2C+eu+sou+a+Eveline" alt="Olá, eu sou a Eveline" />
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="36" alt="👋" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=2000&color=A855F7&vCenter=true&width=355&height=45&lines=Ol%C3%A1%2C+eu+sou+a+Eveline" alt="Olá, eu sou a Eveline" /><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="36" alt="👋" />
 </p>
 
 <a href="https://www.linkedin.com/in/eveline-santiago" title="Meu LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>

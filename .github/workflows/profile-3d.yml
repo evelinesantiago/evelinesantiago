@@ -1,0 +1,28 @@
+name: Gerar grafico 3D das contribuicoes
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia, meia-noite no horário de Fortaleza
+  workflow_dispatch:       # permite rodar na mão pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: gerar-grafico-3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          if git commit -m "Atualiza grafico 3D"; then
+            git push
+          fi

@@ -49,24 +49,24 @@
 <sub>Passe o mouse sobre os ícones 👀</sub>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java" height="48" title="Java · back-end no estágio do NPI" alt="java" />
-  <img src="https://skillicons.dev/icons?i=spring" height="48" title="Spring Boot · APIs do sistema do NPI" alt="spring" />
-  <img src="https://skillicons.dev/icons?i=vue" height="48" title="Vue.js · front-end no estágio do NPI" alt="vue" />
+  <img src="https://skillicons.dev/icons?i=java" height="48" title="Java" alt="java" />
+  <img src="https://skillicons.dev/icons?i=spring" height="48" title="Spring Boot" alt="spring" />
+  <img src="https://skillicons.dev/icons?i=vue" height="48" title="Vue.js" alt="vue" />
   <img src="https://skillicons.dev/icons?i=react" height="48" title="React" alt="react" />
   <img src="https://skillicons.dev/icons?i=ts" height="48" title="TypeScript" alt="ts" />
   <img src="https://skillicons.dev/icons?i=js" height="48" title="JavaScript" alt="js" />
   <img src="https://skillicons.dev/icons?i=html" height="48" title="HTML" alt="html" />
-  <img src="https://skillicons.dev/icons?i=css" height="48" title="CSS · Projeto de Interfaces Web" alt="css" />
-  <img src="https://skillicons.dev/icons?i=python" height="48" title="Python · TCC de Machine Learning e Computação em Nuvem" alt="python" />
-  <img src="https://skillicons.dev/icons?i=sklearn" height="48" title="scikit-learn · 5 modelos de classificação no TCC" alt="sklearn" />
+  <img src="https://skillicons.dev/icons?i=css" height="48" title="CSS" alt="css" />
+  <img src="https://skillicons.dev/icons?i=python" height="48" title="Python" alt="python" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="48" title="scikit-learn" alt="sklearn" />
   <img src="https://skillicons.dev/icons?i=postgres" height="48" title="PostgreSQL" alt="postgres" />
   <img src="https://skillicons.dev/icons?i=mysql" height="48" title="MySQL" alt="mysql" />
-  <img src="https://skillicons.dev/icons?i=gitlab" height="48" title="GitLab CI/CD · pipelines de build e testes no NPI" alt="gitlab" />
+  <img src="https://skillicons.dev/icons?i=gitlab" height="48" title="GitLab CI/CD" alt="gitlab" />
   <img src="https://skillicons.dev/icons?i=git" height="48" title="Git" alt="git" />
-  <img src="https://skillicons.dev/icons?i=aws" height="48" title="AWS · AWS Academy Cloud Foundations" alt="aws" />
-  <img src="https://skillicons.dev/icons?i=kotlin" height="48" title="Kotlin · app Android em Desenvolvimento Mobile" alt="kotlin" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="48" title="C++ · Programação Orientada a Objetos" alt="cpp" />
-  <img src="https://skillicons.dev/icons?i=cs" height="48" title="C# · Sistemas Distribuídos e NLW Unite" alt="cs" />
+  <img src="https://skillicons.dev/icons?i=aws" height="48" title="AWS" alt="aws" />
+  <img src="https://skillicons.dev/icons?i=kotlin" height="48" title="Kotlin" alt="kotlin" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="48" title="C++" alt="cpp" />
+  <img src="https://skillicons.dev/icons?i=cs" height="48" title="C#" alt="cs" />
   <img src="https://skillicons.dev/icons?i=idea" height="48" title="IntelliJ IDEA" alt="idea" />
   <img src="https://skillicons.dev/icons?i=pycharm" height="48" title="PyCharm" alt="pycharm" />
   <img src="https://skillicons.dev/icons?i=vscode" height="48" title="VS Code" alt="vscode" />

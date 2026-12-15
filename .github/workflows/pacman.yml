@@ -1,0 +1,29 @@
+name: Gerar Pac-Man das contribuicoes
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia, meia-noite no horário de Fortaleza
+  workflow_dispatch:       # permite rodar na mão pela aba Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Gerar o Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

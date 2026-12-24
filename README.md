@@ -16,9 +16,7 @@
 
 - 👩‍💻 **Desenvolvedora Full Stack** com experiência em **Java (Spring Boot)**, **Vue.js**, integração de APIs e **CI/CD no GitLab**
 - 🎓 Graduanda em **Ciência da Computação** na **UFC – Campus Quixadá** (previsão 2026.2) · Técnica em Redes de Computadores
-- 📊 Meu TCC usa **machine learning** para classificar a **evasão em cursos de Computação no Nordeste**, com dados reais do INEP
-- 🔎 **Em busca de:** vaga como **Desenvolvedora de Software** (júnior ou estágio)
-- 📍 Quixadá – CE · aberta a vagas remotas e híbridas
+- 📍 Quixadá – CE ·· aberta a oportunidades **remotas, híbridas ou presenciais**
 
 ---
 
